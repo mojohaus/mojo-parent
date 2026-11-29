@@ -65,8 +65,6 @@ The Enforcer plugin runs in the `validate` phase and fails the build when:
 * a plugin version is `LATEST` or `RELEASE`, or a plugin has no version,
 * the POM declares repositories, other than snapshot repositories and the plugin repositories `sonatype-central-portal`
   and `apache.snapshots`,
-* a dependency on `org.codehaus.plexus:plexus-component-api` is present, because it conflicts with the container
-  of Maven,
 * `project.scm.connection` is not of the form `scm:git:https://github.com/...git`, or `project.scm.url` is not an
   `https://github.com/...` URL.
 
