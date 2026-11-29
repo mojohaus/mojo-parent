@@ -122,6 +122,8 @@
       <id>slachiewicz</id>
       <name>Sylwester Lachiewicz</name>
       <url>https://github.com/slachiewicz</url>
+      <organization>MojoHaus</organization>
+      <organizationUrl>https://github.com/mojohaus</organizationUrl>
     </developer>
   </developers>
 
@@ -131,7 +133,7 @@
       <subscribe>mojohaus-dev+subscribe@googlegroups.com</subscribe>
       <unsubscribe>mojohaus-dev+unsubscribe@googlegroups.com</unsubscribe>
       <post>mojohaus-dev@googlegroups.com</post>
-      <archive>https://groups.google.com/forum/#!forum/mojohaus-dev</archive>
+      <archive>https://groups.google.com/g/mojohaus-dev</archive>
     </mailingList>
     <mailingList>
       <name>Maven User List</name>
@@ -765,7 +767,7 @@
         <jdk>[17,)</jdk>
       </activation>
       <build>
-        <!--- newer versions of plugins requires JDK 17 -->
+        <!-- Spotless and its formatters need JDK 17 -->
         <plugins>
           <plugin>
             <groupId>com.diffplug.spotless</groupId>
