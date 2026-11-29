@@ -1,3 +1,6 @@
+MojoHaus Parent POM
+===================
+
 Parent POM for all MojoHaus hosted Apache Maven plugins and components.
 
 Latest build status: [![GitHub CI](https://github.com/mojohaus/mojo-parent/actions/workflows/maven.yml/badge.svg)](https://github.com/mojohaus/mojo-parent/actions/workflows/maven.yml)
