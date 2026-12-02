@@ -232,9 +232,9 @@
     <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
     <sisu-maven-plugin.version>1.1.2</sisu-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
-    <palantirJavaFormat.version>2.103.0</palantirJavaFormat.version>
-    <openJavaFormat.version>21.0.2</openJavaFormat.version>
-    <!-- Java formatter of spotless: open-java-format, or palantir-java-format on JDK 17 to 20 (profile java17) -->
+    <openJavaFormat.version>21.1.2</openJavaFormat.version>
+    <!-- the 17 line of open-java-format, for JDK 17 to 20 (profile java17): 17.1.x formats as 21.1.x, so move both together -->
+    <openJavaFormat17.version>17.1.0</openJavaFormat17.version>
     <javaFormat.groupArtifact>dev.openjavaformat:open-java-format</javaFormat.groupArtifact>
     <javaFormat.version>${openJavaFormat.version}</javaFormat.version>
     <project.build.outputTimestamp>2026-07-20T17:55:20Z</project.build.outputTimestamp>
@@ -777,14 +777,13 @@
       </build>
     </profile>
     <profile>
-      <!-- open-java-format needs JDK 21; palantir-java-format formats the same way on JDK 17 -->
+      <!-- open-java-format 21.x needs JDK 21; its 17 line formats the same way on JDK 17 -->
       <id>java17</id>
       <activation>
         <jdk>[17,21)</jdk>
       </activation>
       <properties>
-        <javaFormat.groupArtifact>com.palantir.javaformat:palantir-java-format</javaFormat.groupArtifact>
-        <javaFormat.version>${palantirJavaFormat.version}</javaFormat.version>
+        <javaFormat.version>${openJavaFormat17.version}</javaFormat.version>
       </properties>
     </profile>
     <profile>
@@ -946,11 +945,6 @@
       <id>java-format-dependabot</id>
       <dependencyManagement>
         <dependencies>
-          <dependency>
-            <groupId>com.palantir.javaformat</groupId>
-            <artifactId>palantir-java-format</artifactId>
-            <version>${palantirJavaFormat.version}</version>
-          </dependency>
           <dependency>
             <groupId>dev.openjavaformat</groupId>
             <artifactId>open-java-format</artifactId>
