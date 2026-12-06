@@ -22,7 +22,7 @@
 
   <groupId>org.codehaus.mojo</groupId>
   <artifactId>mojo-parent</artifactId>
-  <version>98</version>
+  <version>99-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <name>MojoHaus Parent</name>
@@ -147,7 +147,7 @@
   <scm>
     <connection>scm:git:https://github.com/mojohaus/mojo-parent.git</connection>
     <developerConnection>scm:git:https://github.com/mojohaus/mojo-parent.git</developerConnection>
-    <tag>98</tag>
+    <tag>HEAD</tag>
     <url>https://github.com/mojohaus/mojo-parent/tree/${project.scm.tag}</url>
   </scm>
   <issueManagement>
@@ -237,7 +237,7 @@
     <openJavaFormat17.version>17.1.0</openJavaFormat17.version>
     <javaFormat.groupArtifact>dev.openjavaformat:open-java-format</javaFormat.groupArtifact>
     <javaFormat.version>${openJavaFormat.version}</javaFormat.version>
-    <project.build.outputTimestamp>2026-12-06T03:05:42Z</project.build.outputTimestamp>
+    <project.build.outputTimestamp>2026-12-06T03:05:49Z</project.build.outputTimestamp>
     <!-- mono-module doesn't require site:stage for scm-publish -->
     <scmpublish.content>${project.reporting.outputDirectory}</scmpublish.content>
     <junit5.version>5.14.5</junit5.version>
@@ -327,7 +327,7 @@
             <dependency>
               <groupId>org.codehaus.mojo</groupId>
               <artifactId>mojo-parent</artifactId>
-              <version>98</version>
+              <version>99-SNAPSHOT</version>
               <classifier>config</classifier>
             </dependency>
             <dependency>
