@@ -205,7 +205,7 @@
     <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
     <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
     <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
-    <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
+    <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
     <maven-fluido-skin.version>2.1.0</maven-fluido-skin.version>
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <maven-help-plugin.version>3.6.0</maven-help-plugin.version>
@@ -225,7 +225,7 @@
     <maven-shade-plugin.version>3.6.2</maven-shade-plugin.version>
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
     <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     <maven-wrapper-plugin.version>3.3.4</maven-wrapper-plugin.version>
     <njord.version>0.10.0</njord.version>
     <mrm-maven-plugin.version>1.8.0</mrm-maven-plugin.version>
@@ -234,7 +234,7 @@
     <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
     <sisu-maven-plugin.version>1.1.2</sisu-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
-    <openJavaFormat.version>21.1.3</openJavaFormat.version>
+    <openJavaFormat.version>21.1.4</openJavaFormat.version>
     <!-- the 17 line of open-java-format, for JDK 17 to 20 (profile java17): 17.1.x formats as 21.1.x, so move both together -->
     <openJavaFormat17.version>17.1.0</openJavaFormat17.version>
     <javaFormat.groupArtifact>dev.openjavaformat:open-java-format</javaFormat.groupArtifact>
