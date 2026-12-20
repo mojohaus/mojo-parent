@@ -903,17 +903,6 @@
           <!-- Apache plugins in alphabetical order -->
           <plugin>
             <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-javadoc-plugin</artifactId>
-            <reportSets>
-              <reportSet>
-                <reports>
-                  <report>javadoc-no-fork</report>
-                </reports>
-              </reportSet>
-            </reportSets>
-          </plugin>
-          <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-plugin-report-plugin</artifactId>
             <reportSets>
               <reportSet>
