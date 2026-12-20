@@ -77,7 +77,7 @@ Profiles
 | `java17`                         | on JDK 17 to 20                           | Formats Java with palantir-java-format, since open-java-format needs JDK 21.                                               |
 | `format-check`                   | when the `CI` environment variable is set | Makes Spotless check the formatting instead of fixing it.                                                                  |
 | `mojo-release`                   | on request                                | Used for a release: publishes through Njord, and attaches the source release, the sources, the Javadoc and the signatures. |
-| `reporting`                      | unless `-DskipReports=true`               | Adds the Javadoc, plugin and project information reports to the site.                                                      |
+| `reporting`                      | unless `-DskipReports=true`               | Adds the plugin and project information reports to the site.                                                              |
 | `java-format-dependabot`         | on request                                | Only lets Dependabot see the versions of the Java formatters.                                                              |
 
 Spotless - automatic code formatting
