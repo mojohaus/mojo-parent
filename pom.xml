@@ -212,7 +212,7 @@
     <maven-install-plugin.version>3.2.0</maven-install-plugin.version>
     <maven-invoker-plugin.version>3.10.1</maven-invoker-plugin.version>
     <!-- Groovy for invoker scripts on JDK 17+ (java17+ profile); below 17 the invoker's own Groovy 4 is used -->
-    <maven-invoker-plugin.groovy.version>6.0.1</maven-invoker-plugin.groovy.version>
+    <maven-invoker-plugin.groovy.version>6.0.2</maven-invoker-plugin.groovy.version>
     <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
     <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
     <maven-jxr-plugin.version>3.6.0</maven-jxr-plugin.version>
@@ -223,7 +223,7 @@
     <maven-scm-publish-plugin.version>3.3.0</maven-scm-publish-plugin.version>
     <maven-shade-plugin.version>3.6.2</maven-shade-plugin.version>
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
-    <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+    <maven-source-plugin.version>3.5.0</maven-source-plugin.version>
     <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     <maven-wrapper-plugin.version>3.3.4</maven-wrapper-plugin.version>
     <njord.version>0.10.0</njord.version>
@@ -233,7 +233,7 @@
     <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
     <sisu-maven-plugin.version>1.1.2</sisu-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
-    <openJavaFormat.version>21.1.4</openJavaFormat.version>
+    <openJavaFormat.version>21.2.0</openJavaFormat.version>
     <!-- the 17 line of open-java-format, for JDK 17 to 20 (profile java17): 17.1.x formats as 21.1.x, so move both together -->
     <openJavaFormat17.version>17.1.0</openJavaFormat17.version>
     <javaFormat.groupArtifact>dev.openjavaformat:open-java-format</javaFormat.groupArtifact>
