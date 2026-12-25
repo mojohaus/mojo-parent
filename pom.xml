@@ -225,7 +225,7 @@
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
     <maven-source-plugin.version>3.5.0</maven-source-plugin.version>
     <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
-    <maven-wrapper-plugin.version>3.3.4</maven-wrapper-plugin.version>
+    <maven-wrapper-plugin.version>3.4.0</maven-wrapper-plugin.version>
     <njord.version>0.10.0</njord.version>
     <mrm-maven-plugin.version>1.8.0</mrm-maven-plugin.version>
     <modello-maven-plugin.version>2.10.2</modello-maven-plugin.version>
