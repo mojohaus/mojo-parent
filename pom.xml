@@ -942,18 +942,5 @@
         </plugins>
       </reporting>
     </profile>
-    <profile>
-      <!-- a profile to allow dependabot to manage the Java formatter versions -->
-      <id>java-format-dependabot</id>
-      <dependencyManagement>
-        <dependencies>
-          <dependency>
-            <groupId>dev.openjavaformat</groupId>
-            <artifactId>open-java-format</artifactId>
-            <version>${openJavaFormat.version}</version>
-          </dependency>
-        </dependencies>
-      </dependencyManagement>
-    </profile>
   </profiles>
 </project>
