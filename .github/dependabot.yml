@@ -4,10 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    groups:
-      maven:
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
     ignore:
       # Stay on Maven 3.9.x for the managed Maven API
       - dependency-name: "org.apache.maven:maven-plugin-api"
@@ -26,6 +22,3 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    groups:
-      github-actions:
-        patterns: ["*"]
