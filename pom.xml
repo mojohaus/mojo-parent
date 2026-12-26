@@ -677,6 +677,9 @@
                 <enforceBytecodeVersion>
                   <!-- the plugin runs on the JVM mojo.java.target names, so its dependencies must too -->
                   <maxJdkVersion>${mojo.java.target}</maxJdkVersion>
+                  <ignoredScopes>
+                    <ignoredScope>test</ignoredScope>
+                  </ignoredScopes>
                 </enforceBytecodeVersion>
                 <requireProperty>
                   <property>project.scm.connection</property>
