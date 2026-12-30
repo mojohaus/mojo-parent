@@ -210,7 +210,7 @@
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <maven-help-plugin.version>3.6.0</maven-help-plugin.version>
     <maven-install-plugin.version>3.2.0</maven-install-plugin.version>
-    <maven-invoker-plugin.version>3.10.1</maven-invoker-plugin.version>
+    <maven-invoker-plugin.version>3.11.0</maven-invoker-plugin.version>
     <!-- Groovy for invoker scripts on JDK 17+ (java17+ profile); below 17 the invoker's own Groovy 4 is used -->
     <maven-invoker-plugin.groovy.version>6.0.2</maven-invoker-plugin.groovy.version>
     <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
