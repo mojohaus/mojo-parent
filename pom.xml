@@ -212,7 +212,7 @@
     <maven-install-plugin.version>3.2.0</maven-install-plugin.version>
     <maven-invoker-plugin.version>3.11.0</maven-invoker-plugin.version>
     <!-- Groovy for invoker scripts on JDK 17+ (java17+ profile); below 17 the invoker's own Groovy 4 is used -->
-    <maven-invoker-plugin.groovy.version>6.0.2</maven-invoker-plugin.groovy.version>
+    <invokerGroovyVersion>6.0.2</invokerGroovyVersion>
     <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
     <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
     <maven-jxr-plugin.version>3.6.0</maven-jxr-plugin.version>
@@ -767,17 +767,17 @@
                 <dependency>
                   <groupId>org.apache.groovy</groupId>
                   <artifactId>groovy</artifactId>
-                  <version>${maven-invoker-plugin.groovy.version}</version>
+                  <version>${invokerGroovyVersion}</version>
                 </dependency>
                 <dependency>
                   <groupId>org.apache.groovy</groupId>
                   <artifactId>groovy-json</artifactId>
-                  <version>${maven-invoker-plugin.groovy.version}</version>
+                  <version>${invokerGroovyVersion}</version>
                 </dependency>
                 <dependency>
                   <groupId>org.apache.groovy</groupId>
                   <artifactId>groovy-xml</artifactId>
-                  <version>${maven-invoker-plugin.groovy.version}</version>
+                  <version>${invokerGroovyVersion}</version>
                 </dependency>
               </dependencies>
             </plugin>
